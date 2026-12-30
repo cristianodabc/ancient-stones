@@ -78,7 +78,7 @@ jobs:
 
       - name: Run TruffleHog on pull request changes
         if: github.event_name == 'pull_request'
-        uses: trufflesecurity/trufflehog@3bd2b5887eb0efb8fa18bfd1d296032924e4ffdc # v3.99.9
+        uses: trufflesecurity/trufflehog@3dc82c45120c916f3c5bbc5d56f4a75bbb70cb47 # v3.101.0
         with:
           path: ./
           base: ${{ github.event.pull_request.base.sha }}
@@ -87,7 +87,7 @@ jobs:
 
       - name: Run TruffleHog on repository history
         if: github.event_name != 'pull_request'
-        uses: trufflesecurity/trufflehog@3bd2b5887eb0efb8fa18bfd1d296032924e4ffdc # v3.99.9
+        uses: trufflesecurity/trufflehog@3dc82c45120c916f3c5bbc5d56f4a75bbb70cb47 # v3.101.0
         with:
           path: ./
           extra_args: --only-verified
